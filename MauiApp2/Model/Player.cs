@@ -1,10 +1,34 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+using SQLite;
 
-namespace MauiApp2.Model
+namespace IsraeliBasketballApp.Models
 {
-    internal class Player
+    public class Player
     {
+        [PrimaryKey, AutoIncrement]
+        public int Id { get; set; }
+
+        [Unique]
+        public string ExternalId { get; set; }
+
+        [NotNull]
+        public string Name { get; set; }
+
+        public int TeamId { get; set; }
+
+        public string Position { get; set; }
+
+        public int? JerseyNumber { get; set; }
+
+        public double? PointsPerGame { get; set; }
+
+        public double? MinutesPerGame { get; set; }
+
+        public double? ReboundsPerGame { get; set; }
+
+        public double? AssistsPerGame { get; set; }
+
+        public string ImageUrl { get; set; }
     }
 }
+

@@ -1,10 +1,22 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+using SQLite;
 
-namespace MauiApp2.Model
+namespace IsraeliBasketballApp.Models
 {
-    internal class Team
+    public class Team
     {
+        [PrimaryKey, AutoIncrement]
+        public int Id { get; set; }
+
+        [Unique]
+        public string ExternalId { get; set; }
+
+        [NotNull]
+        public string Name { get; set; }
+
+        public string City { get; set; }
+
+        public string LogoUrl { get; set; }
     }
 }
+
