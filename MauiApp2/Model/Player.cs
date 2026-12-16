@@ -1,4 +1,5 @@
 ﻿
+
 using SQLite;
 
 namespace IsraeliBasketballApp.Models
@@ -8,9 +9,6 @@ namespace IsraeliBasketballApp.Models
         [PrimaryKey, AutoIncrement]
         public int Id { get; set; }
 
-        [Unique]
-        public string ExternalId { get; set; }
-
         [NotNull]
         public string Name { get; set; }
 
@@ -19,6 +17,10 @@ namespace IsraeliBasketballApp.Models
         public string Position { get; set; }
 
         public int? JerseyNumber { get; set; }
+
+        public int? HeightCm { get; set; }
+
+        public int GamesPlayed { get; set; }
 
         public double? PointsPerGame { get; set; }
 
@@ -31,4 +33,5 @@ namespace IsraeliBasketballApp.Models
         public string ImageUrl { get; set; }
     }
 }
+
 
